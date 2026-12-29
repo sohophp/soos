@@ -363,6 +363,8 @@ Googlebot log notes:
 
 ## Release Checklist
 
+CI runs the dependency audit and build on Node.js 22. The browser job uses Ubuntu 24.04 for Playwright 1.58.2. When changing the runner or Playwright, verify that `npx playwright install --with-deps chromium` and both Chromium projects pass on a clean runner.
+
 When functionality, setup, deployment, or user-facing behavior changes:
 
 1. Update `README.md` if usage or configuration changes.

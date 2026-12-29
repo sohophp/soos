@@ -34,6 +34,7 @@ for (const command of [
 assert.match(workflow, /npm ci/);
 assert.match(workflow, /npm run audit:dependencies/);
 assert.match(workflow, /npm run check/);
+assert.match(workflow, /^  e2e:\r?\n(?:    #[^\r\n]*\r?\n)*    runs-on: ubuntu-24\.04\r?$/m);
 assert.match(workflow, /playwright install --with-deps chromium/);
 assert.match(workflow, /npm run test:e2e/);
 assert.equal(packageJson.scripts["db:status"], "node --env-file-if-exists=.env scripts/db-status.js");

@@ -1,5 +1,11 @@
 # soos 开发文档
 
+## 2026-12-29 依赖审计与 Chromium 测试环境
+
+- 锁文件在原声明范围内更新到 Undici 7.30.5、Vite 8.1.7 和 concurrently 10.0.7，同时更新相关传递依赖。应用版本仍为 0.2.0。
+- Playwright 1.58.2 的端到端测试使用 Ubuntu 24.04。保留 Node.js 22、依赖审计门槛、Chromium 系统依赖安装及桌面和移动两组测试。
+- 验收时从干净环境执行 `npm ci`、`npm run audit:dependencies`、`npm run check`、`npx playwright install --with-deps chromium` 和 `npm run test:e2e`。升级测试镜像时同步核对 Playwright 的支持范围和运维测试。
+
 ## 当前批次：Phase 1 产品审计与 Issue 模型收敛
 
 - 已完成：创建 `docs/product-audit-2026-06.md`，记录当前能力、UI 噪音、诊断可信度缺口、产品闭环缺口、本次范围与明确不做范围。
