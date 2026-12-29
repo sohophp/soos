@@ -4,6 +4,11 @@ All notable changes to soos will be documented in this file.
 
 ## [Unreleased]
 
+### CI and dependencies
+
+- Refreshed the npm lockfile for Undici, Vite and concurrently, including their affected transitive dependencies, within the existing package ranges.
+- Pinned the Chromium test job to Ubuntu 24.04 to keep Playwright's system dependency installation reproducible.
+
 ### Product convergence
 
 - Added a June 2026 product audit that identifies current capabilities, UI noise, diagnostic trust gaps, product-closure gaps, Phase 1 scope, and explicit non-goals.
